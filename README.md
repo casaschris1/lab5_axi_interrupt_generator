@@ -100,3 +100,25 @@ The AXI-Lite simulation completed with zero testbench errors. Physical hardware 
 ECE 520/L - System-on-Chip Design
 
 Lab 5: Interrupt Generator
+
+## Project Demonstration
+
+### Zynq SoC Block Design
+
+![Block Design](images/block_design.png)
+
+### Interrupt Generator Simulation
+
+![Interrupt Waveform](images/interrupt_waveform.png)
+
+### AXI-Lite Simulation
+
+![AXI Simulation](images/axi_simulation.png)
+
+### Physical Hardware Verification
+
+![Hardware Test](images/hardware_test.png)
+
+### Interactive Serial Terminal
+
+![Interactive Menu](images/interactive_menu.png)
